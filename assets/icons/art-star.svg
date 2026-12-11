@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256"><defs>
+ <linearGradient id="gold" x1="0" x2="0.8" y1="0" y2="1"><stop stop-color="#FFEA91"/><stop offset="0.5" stop-color="#FFC433"/><stop offset="1" stop-color="#E9940D"/></linearGradient>
+ <linearGradient id="orange" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#FFCB64"/><stop offset="0.52" stop-color="#FF7B21"/><stop offset="1" stop-color="#E84B1C"/></linearGradient>
+ <linearGradient id="blue" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#85C5F2"/><stop offset="1" stop-color="#2466BF"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="5"/></filter></defs><ellipse cx="130" cy="215" rx="76" ry="12" fill="#D7AD5B" opacity=".17" filter="url(#shadow)"/><path d="m128 28 31 59 65 10-47 46 11 68-60-33-60 33 11-68-47-46 65-10Z" fill="url(#gold)" stroke="#E7A126" stroke-width="6" stroke-linejoin="round"/><path d="m128 49 25 49 54 9-39 38" fill="none" stroke="#FFF0B3" stroke-width="6" stroke-linecap="round"/><g stroke="#F4B12E" stroke-width="5" stroke-linecap="round"><path d="M36 38 24 23M21 73H5M213 42l15-16M232 80h18"/></g></svg>
